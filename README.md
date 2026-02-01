@@ -5,6 +5,10 @@
 2. Add your Wi-Fi `SSID` and `PASS` into the sketch.
 3. Compile and upload the sketch. Enjoy!
 
+## Preparing
+1. Once run "pip install platformio pyinstaller -r tools/requirements.txt"
+2. To build ESP32 firmware & desktop app run "python scripts/build_all.py"
+
 ## Wiring & Additional Info
 1. Hardware used for this project:
    - ESP32-C3
